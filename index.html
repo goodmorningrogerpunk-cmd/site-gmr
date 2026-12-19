@@ -361,8 +361,8 @@ html {
 }
 
 .reveal {
-    opacity: 0;
-    transform: translateY(30px);
+    opacity: 1;
+    transform: translateY(0);
     transition: all 0.8s ease-out;
 }
 
@@ -370,21 +370,21 @@ html {
     opacity: 1;
     transform: translateY(0);
 }
-    #musiques p, #contact p {
+#musiques p, #contact p {
     font-family: 'Bebas Neue', Impact, sans-serif !important;
-    font-size: 1.6rem; /* On augmente un peu car Bebas écrit petit */
+    font-size: 1.6rem;
     letter-spacing: 1px;
 }
-    h1 {
+h1 {
     margin: 0;
     padding: 0;
     line-height: 0;
 }
-    .article-subtitle {
-    display: block; /* Pour qu'il prenne toute la ligne */
+.article-subtitle {
+    display: block;
     font-family: 'Bebas Neue', sans-serif !important;
     font-size: 1.8rem;
-    color: #12C3FF; /* Ton bleu signature */
+    color: #12C3FF;
     margin-bottom: 20px;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -404,7 +404,7 @@ html {
 }
 
 .nav-btn-90s {
-    color: #00FF00 !important; /* Vert néon 90s */
+    color: #00FF00 !important;
     border: 1px solid #00FF00;
     padding: 4px 10px;
     border-radius: 5px;
@@ -416,7 +416,7 @@ html {
     box-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
 }
 .nav-btn-billetterie {
-    color: #F625FF !important; /* Rose fluo punk */
+    color: #F625FF !important;
     border: 1px solid #F625FF;
     padding: 4px 10px;
     border-radius: 5px;
@@ -458,13 +458,13 @@ html {
 <body>
     <div id="lightbox" onclick="this.style.display='none'"><img src="" alt="Agrandissement"></div>
     <div class="logo-wrapper">
-    <h1>
-        <img src="Goodmorningrogerlogo.png" class="logo-groupe-principal" alt="Good Morning Roger - Groupe de Punk Rock Covers">
-    </h1>
-    <img src="rogerchat.png" class="mascotte-pop" alt="Roger le Chat">
-</div>
+        <h1>
+            <img src="Goodmorningrogerlogo.png" class="logo-groupe-principal" alt="Good Morning Roger - Groupe de Punk Rock Covers">
+        </h1>
+        <img src="rogerchat.png" class="mascotte-pop" alt="Roger le Chat">
+    </div>
 
-<nav>
+    <nav>
         <a href="#presentation">Présentation</a>
         <a href="#actus">Actus</a>
         <a href="#concerts">Concerts</a>
@@ -478,467 +478,6 @@ html {
 <section id="presentation" class="reveal">
     <h2>PRÉSENTATION</h2>
     <div class="article-presentation">
-   <div class="article-video">
-    <div class="presentation-item-video"> 
-        <div class="video-container desktop-only" style="position: relative; padding-bottom: 177.77%; height: 0; overflow: hidden; border-radius: 8px;">
-            <video autoplay loop muted playsinline controls preload="auto" poster="photo5.jpg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; background: #000;">
-                <source src="https://goodmorningrogerpunk-cmd.github.io/site-gmr/teaser-GMR-motszik.mp4" type="video/mp4">
-            </video>
-        </div>
-        <div class="video-container mobile-only" style="position: relative; padding-bottom: 177.77%; height: 0; overflow: hidden; border-radius: 8px; border: 2px solid #12C3FF;">
-            <iframe 
-                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
-                src="https://youtube.com/embed/Xw5m0rVZ89U" 
-                title="YouTube video player" 
-                frameborder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                allowfullscreen>
-            </iframe>
-        </div>
-    </div>
-</div>
-        <div class="article-content">
-    <h3>Good Morning Roger, <br>le groupe qui réveille tes souvenirs</h3>
-    <p class="article-subtitle">Des punk covers, des tubes, des dessins animés et du fun</p>
-            <div class="article-text">
-                <p><strong>Good Morning Roger</strong>, c’est le groupe qui a eu la (mauvaise ?) idée de mélanger le punk-rock avec tout ce que tu n’assumais pas d’écouter quand tu étais ado.</p>
-                <p>Au programme : des tubes légendaires comme <em>La Tribu de Dana, Les Rois du Monde, Moi Lolita</em> et même des génériques culte genre <em>Denver le dernier dinosaure</em> ou les classiques du <em>Club Dorothée</em>... le tout à la sauce punk-rock déjanté.</p>
-                <p> Le groupe, originaire de Clisson dans le Vignoble Nantais, est composé de Marc au chant et Jean-Louis à la guitare. Sur scène, il sont rejoints par un PC multi-instrumentiste et une sublime TV cathodique afin d'offrir un show décalé qui envoie du lourd ! </p>
-                <p>C’est énergique, festif, nostalgique et totalement décomplexé, c'est Good Morning Roger !</p>
-            </div>
-        </div>
-    </div>
-    <div class="presentation-grid">
-        <div class="presentation-item"><img src="photo9.jpg" alt="Marc - chanteur de Good Morning Roger"></div>
-        <div class="presentation-item"><img src="photo1.jpg" alt="Good Morning Roger - groupe de musique punk rock TV 1"></div>
-        <div class="presentation-item"><img src="photo4.jpg" alt="Good Morning Roger - groupe de musique punk rock TAG 1"></div>
-        <div class="presentation-item"><img src="photo5.jpg" alt="Good Morning Roger - groupe de musique punk rock CONCERT 1"></div>
-        <div class="presentation-item"><img src="photo10.jpg" alt="Jean-Louis - guitariste de Good Morning Roger"></div>
-    </div>
-</section>
-
-<section id="actus" class="reveal">
-    <h2>ACTUS</h2>
-    <div class="article-actus">
-        <div class="actus-photo" style="width: 100%;">
-            <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 5px; border: 1px solid #333;">
-                <iframe 
-                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
-                    src="https://www.youtube.com/embed/5NZQyeBbNS0" 
-                    title="Good Morning Roger - Père Castor" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                    referrerpolicy="strict-origin-when-cross-origin" 
-                    allowfullscreen>
-                </iframe>
-            </div>
-        </div>
-        <div class="actus-content">
-            <h3>Nouveau clip : Père Castor</h3>
-            <div class="actus-text">
-                <p>Découvre notre nouveau clip : Père Castor, remanié à la sauce Good Morning Roger.</p>
-                <p>On s'est bien marré à tourner ce clip réalisé par Ferd Films. Comme quoi, ça vaut toujours le coup de garder ses jouets d'enfance.</p>
-                <p style="font-weight: bold; color: #12C3FF;">On a trop hâte de jouer la chanson en live !</p>
-            </div>
-        </div>
-    </div>
-    
-    <div class="article-actus">
-        <div class="actus-photo"><img src="pochette-clubroger2.jpg" alt="Good Morning Roger - pochette Club Roger 2"></div>
-        <div class="actus-content">
-            <h3>On prépare un nouvel album</h3>
-            <div class="actus-text">
-                <p>Dans notre premier album "Club Roger" sorti en 2025 on reprenait des génériques de dessins animés.</p>
-                <p>Sauf qu'on s'est rendu compte, après coup, qu'on avait pas fait TOUS les génériques qui existaient, du coup ben... on va faire un nouvel album avec d'autres génériques de dessins animés. Son nom : Club Roger 2 !</p>
-                <p style="font-weight: bold; color: #12C3FF;">Sortie prévue le 20 mars 2027 !</p>
-            </div>
-        </div>
-    </div>
-
-<div class="article-actus">
-        <div class="actus-photo"><img src="affiche RP.jpg" alt="Affiche Release Party Good Morning Roger"></div>
-        <div class="actus-content">
-            <h3>Une release party le 20 mars à Cold Crash</h3>
-            <div class="actus-text">
-                <p>Pour fêter la sortie du nouvel album, on organise une méga fiesta. Au programme : des nouvelles chansons, des cadeaux à gagner et bien sûr de la musique !</p>
-                <p>Pour l'occasion on a invité les copains de Kickban et de Clignement 182 à venir faire les fous avec nous sur scène. Et petite cerise sur le gâteau : chaque ticket acheté vaudra pour 1 ticket de tombola te permettant de gagner des super lots (tu peux maximiser tes chances en achetant plus de tickets !) </p>
-                <p style="font-weight: bold; color: #12C3FF;">Rendez-vous le 20 mars 2027 à 19h30 à Cold Crash à Rezé</p>
-                <a href="https://www.helloasso.com/associations/boogers-productions/evenements/release-party-good-morning-roger-avec-clignement-182-et-kickban" target="_blank" class="btn-billetterie-article">Je prends tout de suite ma place</a>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="concerts" class="reveal">
-    <h2>CONCERTS</h2>
-<div class="concert-list">
-<p style="color: #fff; font-weight: bold; text-align: center; font-size: 1.3rem; margin-top: -15px; margin-bottom: 40px; letter-spacing: 2px; text-transform: uppercase; text-shadow: 0 0 10px rgba(18, 195, 255, 0.7);">
-    LES CONCERTS À VENIR
-</p>
-
-<!-- CONTENEUR DES CONCERTS À VENIR -->
-<div class="concert-container" id="upcoming-concerts">
-    <!-- DATES 2026 -->
-    <a href="https://www.facebook.com/events/3233615933482214?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2026-02-13">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">13</span><span class="date-month">FÉVRIER</span></div>
-            <div class="concert-info"><span class="concert-lieu">Le Petit Café de Rezé</span><span class="concert-ville">Rezé (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/Gapette/" target="_blank" class="concert-row-link" data-date="2026-03-28">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">28</span><span class="date-month">MARS</span></div>
-            <div class="concert-info"><span class="concert-lieu">La Gapette</span><span class="concert-ville">Les Epesses (85)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/lelutindetravers/?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2026-04-04">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">04</span><span class="date-month">AVRIL</span></div>
-            <div class="concert-info"><span class="concert-lieu">Lutin de Travers</span><span class="concert-ville">Nantes (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/p/La-Forge-100063457422069/" target="_blank" class="concert-row-link" data-date="2026-04-05">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">05</span><span class="date-month">AVRIL</span></div>
-            <div class="concert-info"><span class="concert-lieu">La Forge</span><span class="concert-ville">Chambretaud (85)</span></div>
-        </div>
-    </a>
-    <a href="https://brasserie-brume.fr" target="_blank" class="concert-row-link" data-date="2026-05-08">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">08</span><span class="date-month">MAI</span></div>
-            <div class="concert-info"><span class="concert-lieu">Brasserie Horizon</span><span class="concert-ville">Questembert (56)</span></div>
-        </div>
-    </a>
-    <a href="https://www.bar-caveetvous-clisson.fr/" target="_blank" class="concert-row-link" data-date="2026-06-05">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">05</span><span class="date-month">JUIN</span></div>
-            <div class="concert-info"><span class="concert-lieu">Fête de la Musique (La Cave et Vous)</span><span class="concert-ville">Mouzillon (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.larcadiafougeres.fr/" target="_blank" class="concert-row-link" data-date="2026-06-13">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">13</span><span class="date-month">JUIN</span></div>
-            <div class="concert-info"><span class="concert-lieu">L'Arcadia</span><span class="concert-ville">Fougères (35)</span></div>
-        </div>
-    </a>
-    <a href="https://www.bar-caveetvous-clisson.fr/" target="_blank" class="concert-row-link" data-date="2026-06-17">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">17</span><span class="date-month">JUIN</span></div>
-            <div class="concert-info"><span class="concert-lieu">La Cave et Vous / Hellfest</span><span class="concert-ville">Clisson (44)</span></div>
-        </div>
-    </a>
-    <a href="http://www.vandb.fr/magasin/poitiers-sud/" target="_blank" class="concert-row-link" data-date="2026-07-02">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">02</span><span class="date-month">JUILLET</span></div>
-            <div class="concert-info"><span class="concert-lieu">V and B</span><span class="concert-ville">Poitiers (86)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/Rivesdautise?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2026-07-03">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">03</span><span class="date-month">JUILLET</span></div>
-            <div class="concert-info"><span class="concert-lieu">Rives-d'Autise s'amuse</span><span class="concert-ville">Rives d'Autise (85)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/Lemillebornes/" target="_blank" class="concert-row-link" data-date="2026-07-04">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">04</span><span class="date-month">JUILLET</span></div>
-            <div class="concert-info"><span class="concert-lieu">Mille Bornes</span><span class="concert-ville">Redon (35)</span></div>
-        </div>
-    </a>
-    <a href="https://breizhpms.fr/" target="_blank" class="concert-row-link" data-date="2026-07-11">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">11</span><span class="date-month">JUILLET</span></div>
-            <div class="concert-info"><span class="concert-lieu">Breizh PMS Festival</span><span class="concert-ville">Guémené-Penfao (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.instagram.com/lecova_lsd/" target="_blank" class="concert-row-link" data-date="2026-07-25">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">25</span><span class="date-month">JUILLET</span></div>
-            <div class="concert-info"><span class="concert-lieu">Le Cova</span><span class="concert-ville">Les Sables d'Olonne (85)</span></div>
-        </div>
-    </a>
-    <a href="https://www.goodmorningroger.fr" target="_blank" class="concert-row-link" data-date="2026-07-31">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">31</span><span class="date-month">JUILLET</span></div>
-            <div class="concert-info"><span class="concert-lieu">Hangar 24</span><span class="concert-ville">Nantes (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.bonrepos.bzh/index.php/fr/" target="_blank" class="concert-row-link" data-date="2026-08-01">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">01</span><span class="date-month">AOÛT</span></div>
-            <div class="concert-info"><span class="concert-lieu">Son et Lumière de Bon Repos</span><span class="concert-ville">Bon-Repos (22)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/laminuteblondefc/?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2026-08-07">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">07</span><span class="date-month">AOÛT</span></div>
-            <div class="concert-info"><span class="concert-lieu">La Minute Blonde</span><span class="concert-ville">Fontenay-le-Comte (85)</span></div>
-        </div>
-    </a>
-    <a href="https://www.leferrailleur.fr/agenda" target="_blank" class="concert-row-link" data-date="2026-08-28">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">28</span><span class="date-month">AOÛT</span></div>
-            <div class="concert-info"><span class="concert-lieu">Le Ferrailleur (concert sauvage)</span><span class="concert-ville">Nantes (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.admr44.org/forum-festif-no-limit-edition-2026" target="_blank" class="concert-row-link" data-date="2026-09-05">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">05</span><span class="date-month">SEPT.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Forum Festif No Limit</span><span class="concert-ville">Teillé (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/Gapette/" target="_blank" class="concert-row-link" data-date="2026-09-12">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">12</span><span class="date-month">SEPT.</span></div>
-            <div class="concert-info"><span class="concert-lieu">La Gapette</span><span class="concert-ville">Les Epesses (85)</span></div>
-        </div>
-    </a>
-    <a href="https://www.brasseriesoma.fr/" target="_blank" class="concert-row-link" data-date="2026-09-18">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">18</span><span class="date-month">SEPT.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Brasserie Soma</span><span class="concert-ville">Le Loroux-Bottereau (44)</span></div>
-        </div>
-    </a>
-    <a href="https://fb.me/e/kaJoFzaaK" target="_blank" class="concert-row-link" data-date="2026-09-19">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">19</span><span class="date-month">SEPT.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Le Petit Café de Rezé</span><span class="concert-ville">Rezé (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.lespapasbrasseurs.fr/" target="_blank" class="concert-row-link" data-date="2026-09-25">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">25</span><span class="date-month">SEPT.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Les Papas Brasseurs</span><span class="concert-ville">Saint-Hilaire-de-Clisson (44)</span></div>
-        </div>
-    </a>
-        <a href="https://fb.me/e/6MYPf235F" target="_blank" class="concert-row-link" data-date="2026-10-09">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">09</span><span class="date-month">OCT.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Les Ateliers de Bitche</span><span class="concert-ville">Nantes (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/lesdecapsules/" target="_blank" class="concert-row-link" data-date="2026-10-23">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">23</span><span class="date-month">OCT.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Les Décapsulés</span><span class="concert-ville">Baud (56)</span></div>
-        </div>
-    </a>
-    <a href="https://www.festival-mots-zik.com/" target="_blank" class="concert-row-link" data-date="2026-11-06">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">06</span><span class="date-month">NOV.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Festival Mots-Zik</span><span class="concert-ville">Saint-Jacut-les-Pins (56)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/lesfleursdumaltnantes/" target="_blank" class="concert-row-link" data-date="2026-11-26">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">26</span><span class="date-month">NOV.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Les Fleurs du Malt - Festival Culture Bar-Bars (avec Kickban)</span><span class="concert-ville">Nantes (44)</span></div>
-        </div>
-    </a>    
-
-    <!-- CATÉGORIE & DATES 2027 -->
-    <div id="upcoming-2027-wrapper">
-        <h3 class="upcoming-year-title">2027</h3>
-        <a href="https://brasserie-brume.fr/" target="_blank" class="concert-row-link" data-date="2027-03-06">
-            <div class="concert-row">
-                <div class="concert-date-box"><span class="date-day">06</span><span class="date-month">MARS</span></div>
-                <div class="concert-info"><span class="concert-lieu">Brasserie Brume - Bar Horizon</span><span class="concert-ville">Questembert (56)</span></div>
-            </div>
-        </a>
-        <a href="https://www.helloasso.com/associations/boogers-productions/evenements/release-party-good-morning-roger-avec-clignement-182-et-kickban" target="_blank" class="concert-row-link" data-date="2027-03-20">
-            <div class="concert-row">
-                <div class="concert-date-box"><span class="date-day">20</span><span class="date-month">MARS</span></div>
-                <div class="concert-info"><span class="concert-lieu">Release Party Club Roger 2 (Guests : Kickban + Clignement 182) - Cold Crash</span><span class="concert-ville">Rezé (44)</span></div>
-            </div>
-        </a>
-        <a href="https://www.facebook.com/CafeConcerts/?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2027-04-02">
-            <div class="concert-row">
-                <div class="concert-date-box"><span class="date-day">02</span><span class="date-month">AVRIL</span></div>
-                <div class="concert-info"><span class="concert-lieu">La Cave à Son</span><span class="concert-ville">L'Herbergement(85)</span></div>
-            </div>
-        </a>
-        <a href="https://www.instagram.com/bar.ometre/" target="_blank" class="concert-row-link" data-date="2027-04-03">
-            <div class="concert-row">
-                <div class="concert-date-box"><span class="date-day">03</span><span class="date-month">AVRIL</span></div>
-                <div class="concert-info"><span class="concert-lieu">Le Bar O Mètre</span><span class="concert-ville">Saint-Gildas-des-Bois (44)</span></div>
-            </div>
-        </a>
-        <a href="" target="_blank" class="concert-row-link" data-date="2027-04-10">
-            <div class="concert-row">
-                <div class="concert-date-box"><span class="date-day">10</span><span class="date-month">AVRIL</span></div>
-                <div class="concert-info"><span class="concert-lieu">Événement annoncé prochainement</span><span class="concert-ville">Lieu annoncé prochainement</span></div>
-            </div>
-        </a>
-        <a href="https://www.facebook.com/profile.php?id=61573474490502" target="_blank" class="concert-row-link" data-date="2027-05-21">
-            <div class="concert-row">
-                <div class="concert-date-box"><span class="date-day">21</span><span class="date-month">MAI</span></div>
-                <div class="concert-info"><span class="concert-lieu">Brasserie Brume - Bar Horizon</span><span class="concert-ville">Vannes (56)</span></div>
-            </div>
-        </a>
-        <a href="https://www.facebook.com/MissBagel56" target="_blank" class="concert-row-link" data-date="2027-05-22">
-            <div class="concert-row">
-                <div class="concert-date-box"><span class="date-day">22</span><span class="date-month">MAI</span></div>
-                <div class="concert-info"><span class="concert-lieu">Miss Bagel and Co</span><span class="concert-ville">Saint-Marcel (56)</span></div>
-            </div>
-        </a>
-        <a href="https://www.facebook.com/lphlepouliguen/?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2027-07-22">
-            <div class="concert-row">
-                <div class="concert-date-box"><span class="date-day">22</span><span class="date-month">JUILLET</span></div>
-                <div class="concert-info"><span class="concert-lieu">Guinguettte des Halles</span><span class="concert-ville">Le Pouliguen (44)</span></div>
-            </div>
-        </a> 
-        <a href="" target="_blank" class="concert-row-link" data-date="2027-09-04">
-            <div class="concert-row">
-                <div class="concert-date-box"><span class="date-day">04</span><span class="date-month">SEPT.</span></div>
-                <div class="concert-info"><span class="concert-lieu">Événement annoncé prochainement</span><span class="concert-ville">Lieu annoncé prochainement</span></div>
-            </div>
-        </a>
-        <a href="" target="_blank" class="concert-row-link" data-date="2027-10-31">
-            <div class="concert-row">
-                <div class="concert-date-box"><span class="date-day">31</span><span class="date-month">OCT.</span></div>
-                <div class="concert-info"><span class="concert-lieu">Événement annoncé prochainement</span><span class="concert-ville">Lieu annoncé prochainement</span></div>
-            </div>
-        </a>          
-    </div>
-
-    <!-- DATES 2025 -->
-    <a href="https://www.facebook.com/monkeybikebar?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2025-02-07">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">07</span><span class="date-month">FÉVRIER</span></div>
-            <div class="concert-info"><span class="concert-lieu">Monkey Bike Bar</span><span class="concert-ville">Blain (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/Lelivebar?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2025-02-14">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">14</span><span class="date-month">FÉVRIER</span></div>
-            <div class="concert-info"><span class="concert-lieu">Live Bar</span><span class="concert-ville">Nantes (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/events/2072887263194855?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2025-03-08">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">08</span><span class="date-month">MARS</span></div>
-            <div class="concert-info"><span class="concert-lieu">Le Maka</span><span class="concert-ville">La Montagne (44)</span></div>
-        </div>
-    </a>    
-    <a href="https://www.facebook.com/vandbcaudan?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2025-04-18">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">18</span><span class="date-month">AVRIL</span></div>
-            <div class="concert-info"><span class="concert-lieu">V and B Caudan</span><span class="concert-ville">Caudan (56)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/events/631721443165337?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2025-04-19">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">19</span><span class="date-month">AVRIL</span></div>
-            <div class="concert-info"><span class="concert-lieu">Mille Bornes</span><span class="concert-ville">Redon (35)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/events/588120167028160?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2025-05-31">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">31</span><span class="date-month">MAI</span></div>
-            <div class="concert-info"><span class="concert-lieu">Les Fleurs du Malt</span><span class="concert-ville">Nantes (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/events/696926819869856?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2025-06-07">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">07</span><span class="date-month">JUIN</span></div>
-            <div class="concert-info"><span class="concert-lieu">Les Fleurs du Malt</span><span class="concert-ville">Nantes (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/profile.php?id=100092159003649&locale=fr_FR" target="_blank" class="concert-row-link" data-date="2025-07-12">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">12</span><span class="date-month">JUILLET</span></div>
-            <div class="concert-info"><span class="concert-lieu">Restaurant Entre Potes</span><span class="concert-ville">Bretignolles-sur-Mer (85)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/events/629110150205004?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2025-07-13">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">13</span><span class="date-month">JUILLET</span></div>
-            <div class="concert-info"><span class="concert-lieu"Erbrée Bamboche</span><span class="concert-ville">Erbrée (35)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/events/2930760283786730?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2025-09-05">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">05</span><span class="date-month">SEPT.</span></div>
-            <div class="concert-info"><span class="concert-lieu">La Minute Blonde</span><span class="concert-ville">Fontenay-le-Comte (85)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/events/640687998625305?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2025-09-19">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">19</span><span class="date-month">SEPT.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Les Gros Cailloux</span><span class="concert-ville">Le Bignon (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/events/800031129443856?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2025-10-24">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">24</span><span class="date-month">OCT.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Bar O Mètre</span><span class="concert-ville">Saint-Gildas-des-Bois (44)</span></div>
-        </div>
-    </a>    
-    <a href="https://www.facebook.com/lacaveetvous?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2025-11-08">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">08</span><span class="date-month">NOV.</span></div>
-            <div class="concert-info"><span class="concert-lieu">La Cave et Vous</span><span class="concert-ville">Mouzillon (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.barbeukmetalfest.fr/" target="_blank" class="concert-row-link" data-date="2025-12-06">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">06</span><span class="date-month">DÉC.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Soirée bénévoles Barbeuk Metal Fest</span><span class="concert-ville">Orée-d'Anjou (49)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/events/1898510174357498?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2025-12-13">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">13</span><span class="date-month">DÉC.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Soirée Ghetto Art</span><span class="concert-ville">Nantes (44)</span></div>
-        </div>
-    </a>
-    
-    <!-- DATES 2024 -->
-    <a href="https://www.facebook.com/profile.php?id=100094598455260&locale=fr_FR target="_blank" class="concert-row-link" data-date="2024-09-14">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">14</span><span class="date-month">SEPT.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Bocu'Fest</span><span class="concert-ville">Gétigné (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.facebook.com/events/486980727480650?locale=fr_FR" target="_blank" class="concert-row-link" data-date="2024-09-28">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">28</span><span class="date-month">SEPT.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Décadanse</span><span class="concert-ville">Nantes (44)</span></div>
-        </div>
-    </a>
-    <a href="https://www.lespapasbrasseurs.fr/" target="_blank" class="concert-row-link" data-date="2024-11-15">
-        <div class="concert-row">
-            <div class="concert-date-box"><span class="date-day">15</span><span class="date-month">NOV.</span></div>
-            <div class="concert-info"><span class="concert-lieu">Les Papas Brasseurs</span><span class="concert-ville">Clisson (44)</span></div>
-        </div>
-    </a>    
-</div>
-
-<!-- BOUTON DÉROULANT GÉNÉRAL DES CONCERTS PASSÉS -->
-<details id="past-concerts-details" style="margin-top: 30px; text-align: center;">
-    <summary style="font-family: 'Bebas Neue', Impact, sans-serif; font-size: 1.5rem; color: #12C3FF; cursor: pointer; padding: 12px 25px; border: 2px solid #12C3FF; border-radius: 8px; display: inline-block; background: rgba(0,0,0,0.5); transition: 0.3s; letter-spacing: 1px;">
-        LES CONCERTS PASSÉS ▼
-    </summary>
-    
-    <div style="margin-top: 25px;">
-        <!-- VOLET 2027 -->
-        <details class="past-year-details" id="year-details-2027">
-            <summary class="past-summary">2027 ▼</summary>
-            <div class="concert-container" id="past-concerts-2027" style="margin-top: 10px;"></div>
-        </details>
-
-        <!-- VOLET 2026 -->
-        <details class="past-year-details" id="year-details-2026">
-            <summary class="past-summary">2026 ▼</summary>
-            <div class="concert-container" id="past-concerts-2026" style="margin-top: 10px;"></div>
-        </details>
-
-        <!-- VOLET 2025 -->
-        <details class="past-year-details" id="year-details-2025">
-            <summary class="past-summary">2025 ▼</summary>
-            <div class="concert-container" id="past-concerts-2025" style="margin-top: 10px;"></div>
-        </details>
-
-        <!-- VOLET 2024 -->
-        <details class="past-year-details" id="year-details-2024">
-            <summary class="past-summary">2024 ▼</summary>
-            <div class="concert-container" id="past-concerts-2024" style="margin-top: 10px;"></div>
+        <div class="article-video">
+            <div class="presentation-item-video"> 
+                <div class="video
