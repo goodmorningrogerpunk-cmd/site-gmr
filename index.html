@@ -521,17 +521,22 @@ h1 {
     <h2>ACTUS</h2>
     <div class="article-actus">
         <div class="actus-photo" style="width: 100%;">
-            <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 5px; border: 1px solid #333;">
-                <iframe 
-                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
-                    src="https://www.youtube.com/embed/5NZQyeBbNS0" 
-                    title="Good Morning Roger - Père Castor" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                    referrerpolicy="strict-origin-when-cross-origin" 
-                    allowfullscreen>
-                </iframe>
+            <div class="youtube-facade" onclick="this.innerHTML='<iframe style=\'position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;\' src=\'https://www.youtube.com/embed/5NZQyeBbNS0?autoplay=1\' title=\'Good Morning Roger - Père Castor\' allow=\'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\' allowfullscreen></iframe>'" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 5px; border: 1px solid #333; cursor: pointer; background: #000;">
+                <img src="https://img.youtube.com/vi/5NZQyeBbNS0/maxresdefault.jpg" alt="Good Morning Roger - Père Castor" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; border: 0; border-radius: 0;">
+                <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 60px; height: 42px; background: rgba(255, 0, 0, 0.9); border-radius: 10px; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 15px rgba(0,0,0,0.6);">
+                    <div style="width: 0; height: 0; border-style: solid; border-width: 10px 0 10px 18px; border-color: transparent transparent transparent #ffffff; margin-left: 4px;"></div>
+                </div>
             </div>
         </div>
+        <div class="actus-content">
+            <h3>Nouveau clip : Père Castor</h3>
+            <div class="actus-text">
+                <p>Découvre notre nouveau clip : Père Castor, remanié à la sauce Good Morning Roger.</p>
+                <p>On s'est bien marré à tourner ce clip réalisé par Ferd Films. Comme quoi, ça vaut toujours le coup de garder ses jouets d'enfance.</p>
+                <p style="font-weight: bold;"><a href="https://youtu.be/5NZQyeBbNS0" target="_blank" style="color: #12C3FF; text-decoration: none;">Clique ici pour voir le clip</a></p>
+            </div>
+        </div>
+    </div>
         <div class="actus-content">
             <h3>Nouveau clip : Père Castor</h3>
             <div class="actus-text">
