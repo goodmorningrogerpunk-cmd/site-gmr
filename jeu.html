@@ -172,8 +172,8 @@
         <input type="text" id="player-pseudo" name="pseudo" required maxlength="15" autocomplete="off" style="padding:8px; font-size:16px; background:#1a1a24; border:2px solid #ffd54f; color:#fff;">
       </div>
       <div style="display:flex; flex-direction:column; gap:4px; margin:8px 0; text-align:left;">
-        <label for="player-email" style="font-size:11px; color:#ffd54f;">ADRESSE MAIL :</label>
-        <input type="email" id="player-email" name="email" required autocomplete="off" style="padding:8px; font-size:16px; background:#1a1a24; border:2px solid #ffd54f; color:#fff;">
+        <label for="player-email" style="font-size:11px; color:#ffd54f;">ADRESSE MAIL (facultatif) :</label>
+        <input type="email" id="player-email" name="email" autocomplete="off" style="padding:8px; font-size:16px; background:#1a1a24; border:2px solid #ffd54f; color:#fff;">
       </div>
       <div style="display:flex; justify-content:center; gap:12px; margin-top:10px;">
         <button type="button" id="cancel-save-btn" class="pixel-btn" style="background:#2e2e40; color:#fff; border:3px solid #ffd54f; padding:8px 16px;">RETOUR</button>
@@ -1657,7 +1657,7 @@ cancelSaveBtn.addEventListener('click', () => { saveScoreModal.style.display = '
 
 saveScoreForm.addEventListener('submit', (e) => {
   e.preventDefault(); const pseudo = inputPseudo.value.trim(); const email = inputEmail.value.trim();
-  if (!pseudo || !email) return;
+  if (!pseudo) return;
   saveBtn.disabled = true; saveBtn.textContent = 'ENVOI...';
   const formData = new FormData(); formData.append(ENTRY_PSEUDO, pseudo); formData.append(ENTRY_EMAIL, email); formData.append(ENTRY_SCORE, score);
   const finalizeSubmit = () => { saveScoreModal.style.display = 'none'; saveBtn.disabled = false; saveBtn.textContent = 'SAVE'; gameOverStack.style.display = 'flex'; gameOverSelectedIdx = 0; updateGameOverSelection(); };
