@@ -207,6 +207,24 @@ nav a:hover {
 }
 .concert-ville { color: #12C3FF; font-size: 0.95rem; font-weight: bold; }
 
+    /* STYLE SPÉCIAL RELEASE PARTY */
+.concert-row-special {
+    background: rgba(246, 37, 255, 0.08);
+    border-left: 4px solid #F625FF;
+    box-shadow: 0 0 15px rgba(246, 37, 255, 0.15);
+}
+
+.concert-row-link:hover .concert-row-special {
+    background: rgba(246, 37, 255, 0.16);
+    border-left-color: #F625FF;
+    box-shadow: 0 0 20px rgba(246, 37, 255, 0.35);
+}
+
+.concert-row-special .date-day,
+.concert-row-special .concert-ville {
+    color: #F625FF;
+}
+    
 /* SOUS-TITRE ANNÉE CONCERTS À VENIR */
 .upcoming-year-title {
     font-family: 'Bebas Neue', Impact, sans-serif !important;
@@ -770,7 +788,7 @@ h1 {
             </div>
         </a>
         <a href="https://www.helloasso.com/associations/boogers-productions/evenements/release-party-good-morning-roger-avec-clignement-182-et-kickban" target="_blank" class="concert-row-link" data-date="2027-03-20">
-            <div class="concert-row">
+            <div class="concert-row concert-row-special">
                 <div class="concert-date-box"><span class="date-day">20</span><span class="date-month">MARS</span></div>
                 <div class="concert-info"><span class="concert-lieu">Release Party Club Roger 2 (Guests : Kickban + Clignement 182) - Cold Crash</span><span class="concert-ville">Rezé (44)</span></div>
             </div>
